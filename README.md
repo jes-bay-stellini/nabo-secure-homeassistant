@@ -8,7 +8,7 @@ Home Assistant med Nabo Secure-appen.
 1. Åbn Nabo Secure-appen → **Enheder** → **Forbind hub**, og tryk **Installer i Home Assistant**.
    Eller tilføj dette repository manuelt i Home Assistant under
    **Indstillinger → Tilføjelser → Tilføjelsesbutik → ⋮ → Repositories**:
-   `https://github.com/stellini-ventures/nabo-secure-homeassistant`
+   `https://github.com/jes-bay-stellini/nabo-secure-homeassistant`
 2. Installer **Nabo Secure** og start den.
 3. Indsæt koden fra appen under **Konfiguration**, tryk **Gem** og genstart tilføjelsen.
 

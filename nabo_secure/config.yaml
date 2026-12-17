@@ -2,7 +2,7 @@ name: Nabo Secure
 version: "0.1.0"
 slug: nabo_secure
 description: Sender dine dør-, vindues- og bevægelsessensorer til Nabo Secure-appen.
-url: https://github.com/stellini-ventures/nabo-secure-homeassistant
+url: https://github.com/jes-bay-stellini/nabo-secure-homeassistant
 arch:
   - aarch64
   - amd64
