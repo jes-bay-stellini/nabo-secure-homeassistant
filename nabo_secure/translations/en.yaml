@@ -1,0 +1,6 @@
+configuration:
+  code:
+    name: Kode fra appen
+    description: >-
+      Åbn Nabo Secure-appen → Enheder → Forbind hub, og skriv koden her.
+      Tryk Gem, og genstart tilføjelsen. Koden gælder i 15 minutter.
